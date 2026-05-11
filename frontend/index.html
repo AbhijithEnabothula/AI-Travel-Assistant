@@ -1,0 +1,105 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>AI Travel Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- TOP TITLE -->
+
+        <div class="top-bar">
+
+            <h1>
+                ✈️ AI Travel Assistant
+            </h1>
+
+        </div>
+
+
+
+        <!-- SUBTITLE -->
+
+        <p class="subtitle">
+
+            Plan smart trips using AI-powered travel recommendations
+
+        </p>
+
+
+
+        <!-- AI RECOMMENDATION -->
+
+        <h2>
+            AI Travel Recommendation
+        </h2>
+
+        <div class="recommendation-form">
+
+            <input
+                type="text"
+                id="query"
+                placeholder="Speak or type your travel plan"
+            >
+
+            <input
+                type="number"
+                id="budget"
+                placeholder="Enter Budget"
+            >
+
+            <button onclick="startVoiceInput()">
+                🎤 Voice
+            </button>
+
+            <button onclick="getRecommendation()">
+                Get Recommendation
+            </button>
+
+        </div>
+
+
+
+        <!-- LOADING -->
+
+        <div
+            id="loading"
+            class="loading"
+            style="display:none;"
+        >
+
+            ✈️ AI is planning your smart journey...
+
+        </div>
+
+
+
+        <!-- AI RESULT -->
+
+        <div id="recommendationResult"></div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

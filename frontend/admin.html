@@ -1,0 +1,104 @@
+<!-- admin.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Admin Dashboard
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <h1>
+                🛠️ Admin Dashboard
+            </h1>
+
+            <button onclick="logout()">
+                Logout
+            </button>
+
+        </div>
+
+
+
+        <!-- SUBTITLE -->
+
+        <p class="subtitle">
+
+            Manage hotel database for the
+            AI Travel Assistant system
+
+        </p>
+
+
+
+        <!-- HOTEL MANAGEMENT -->
+
+        <h2>
+            Hotel Management
+        </h2>
+
+        <div class="hotel-form">
+
+            <input
+                type="text"
+                id="hotelName"
+                placeholder="Enter Hotel Name"
+            >
+
+            <input
+                type="text"
+                id="hotelLocation"
+                placeholder="Enter Location"
+            >
+
+            <input
+                type="number"
+                id="hotelPrice"
+                placeholder="Enter Price"
+            >
+
+            <button onclick="addHotel()">
+                ➕ Add Hotel
+            </button>
+
+        </div>
+
+
+
+        <!-- AVAILABLE HOTELS -->
+
+        <h2>
+            Available Hotels
+        </h2>
+
+        <div id="hotelsList"></div>
+
+    </div>
+
+
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

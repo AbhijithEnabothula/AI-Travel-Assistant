@@ -1,0 +1,81 @@
+<!-- login.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Admin Login
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h1>
+                🔐 Admin Login
+            </h1>
+
+
+
+            <p class="subtitle">
+
+                Only authorized admins can
+                manage the hotel database
+
+            </p>
+
+
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Username"
+            >
+
+
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter Password"
+            >
+
+
+
+            <button onclick="login()">
+                Login
+            </button>
+
+
+
+            <button
+                class="back-btn"
+                onclick="window.location.href='home.html'"
+            >
+                ← Back to Home
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>
